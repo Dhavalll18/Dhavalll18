@@ -1,4 +1,4 @@
-# Hi, I'm Dhavalkumar Zala
+# Hi, I'm Dhaval Zala
 
 **Computer Engineering student | AI & GenAI projects | Python + FastAPI**
 
