@@ -8,9 +8,8 @@ I'm a final-year B.E. Computer Engineering student at Government Engineering Col
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI) | Document ingestion and grounded customer-support Q&A prototype | Python, FastAPI, LangChain, Gemini/OpenAI integration, PostgreSQL |
-| [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI) | Resume parsing, heuristic ATS scoring, skill extraction and PDF reports | Python, FastAPI, Next.js, TypeScript, OCR |
-| [PetCare System](https://github.com/Dhavalll18/petcare-system) | Pet profiles, appointment scheduling, tasks and rule-based care tips | React, Node.js, Express, MongoDB |
+| [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI) | Authenticated document upload, retrieval and cited Q&A | Python, FastAPI, LangChain, Gemini, PostgreSQL/pgvector, Next.js |
+| [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI) | Resume parsing, heuristic ATS scoring, job-skill comparison, optional Gemini feedback and PDF reports | Python, FastAPI, Next.js, TypeScript, OCR |
 | [Portfolio](https://github.com/Dhavalll18/portfolio.dev) | Personal developer portfolio | HTML, CSS, JavaScript |
 
 ### Technical interests
